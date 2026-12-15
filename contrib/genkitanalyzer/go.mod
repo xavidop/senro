@@ -3,7 +3,7 @@ module github.com/xavidop/senro/contrib/genkitanalyzer
 go 1.26.11
 
 require (
-	github.com/firebase/genkit/go v1.14.0
+	github.com/firebase/genkit/go v1.15.0
 	github.com/xavidop/senro v0.0.0
 )
 
@@ -15,7 +15,7 @@ require (
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/goccy/go-yaml v1.19.2 // indirect
-	github.com/google/dotprompt/go v0.0.0-20260708220100-73beb993ac95 // indirect
+	github.com/google/dotprompt/go v0.0.0-20261118194220-bdc60beb8a17 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/invopop/jsonschema v0.14.0 // indirect
 	github.com/klauspost/compress v1.20.5 // indirect
@@ -33,7 +33,7 @@ require (
 	go.opentelemetry.io/otel/sdk v1.47.0 // indirect
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
 	go.yaml.in/yaml/v4 v4.0.0-rc.4 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
 
